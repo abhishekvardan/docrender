@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Product catalogue -->
+<catalog xmlns:p="urn:example:product" updated="2026-02-14">
+  <p:product sku="SKU-000" family="Fjord">
+    <name>Item 0</name>
+    <price currency="USD">499.59</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-001" family="Cirrus">
+    <name>Item 1</name>
+    <price currency="USD">352.06</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-002" family="Cirrus">
+    <name>Item 2</name>
+    <price currency="USD">144.31</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-003" family="Fjord">
+    <name>Item 3</name>
+    <price currency="USD">36.46</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-004" family="Fjord">
+    <name>Item 4</name>
+    <price currency="USD">401.10</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-005" family="Borealis">
+    <name>Item 5</name>
+    <price currency="USD">381.62</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-006" family="Ember">
+    <name>Item 6</name>
+    <price currency="USD">143.82</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-007" family="Dynamo">
+    <name>Item 7</name>
+    <price currency="USD">230.21</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-008" family="Borealis">
+    <name>Item 8</name>
+    <price currency="USD">220.62</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-009" family="Cirrus">
+    <name>Item 9</name>
+    <price currency="USD">339.06</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-010" family="Atlas">
+    <name>Item 10</name>
+    <price currency="USD">436.98</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-011" family="Ember">
+    <name>Item 11</name>
+    <price currency="USD">310.74</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-012" family="Fjord">
+    <name>Item 12</name>
+    <price currency="USD">492.90</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-013" family="Ember">
+    <name>Item 13</name>
+    <price currency="USD">61.69</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-014" family="Cirrus">
+    <name>Item 14</name>
+    <price currency="USD">341.43</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-015" family="Cirrus">
+    <name>Item 15</name>
+    <price currency="USD">491.13</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-016" family="Cirrus">
+    <name>Item 16</name>
+    <price currency="USD">438.86</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-017" family="Fjord">
+    <name>Item 17</name>
+    <price currency="USD">134.76</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-018" family="Borealis">
+    <name>Item 18</name>
+    <price currency="USD">174.71</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-019" family="Fjord">
+    <name>Item 19</name>
+    <price currency="USD">482.18</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-020" family="Dynamo">
+    <name>Item 20</name>
+    <price currency="USD">67.06</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-021" family="Ember">
+    <name>Item 21</name>
+    <price currency="USD">335.83</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-022" family="Dynamo">
+    <name>Item 22</name>
+    <price currency="USD">404.02</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-023" family="Fjord">
+    <name>Item 23</name>
+    <price currency="USD">6.15</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-024" family="Fjord">
+    <name>Item 24</name>
+    <price currency="USD">494.92</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-025" family="Atlas">
+    <name>Item 25</name>
+    <price currency="USD">418.67</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-026" family="Borealis">
+    <name>Item 26</name>
+    <price currency="USD">392.17</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-027" family="Ember">
+    <name>Item 27</name>
+    <price currency="USD">145.44</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-028" family="Fjord">
+    <name>Item 28</name>
+    <price currency="USD">230.04</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-029" family="Cirrus">
+    <name>Item 29</name>
+    <price currency="USD">424.17</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-030" family="Borealis">
+    <name>Item 30</name>
+    <price currency="USD">370.79</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-031" family="Cirrus">
+    <name>Item 31</name>
+    <price currency="USD">388.44</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-032" family="Dynamo">
+    <name>Item 32</name>
+    <price currency="USD">337.97</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-033" family="Ember">
+    <name>Item 33</name>
+    <price currency="USD">48.66</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-034" family="Fjord">
+    <name>Item 34</name>
+    <price currency="USD">162.06</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-035" family="Cirrus">
+    <name>Item 35</name>
+    <price currency="USD">350.91</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-036" family="Ember">
+    <name>Item 36</name>
+    <price currency="USD">442.92</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-037" family="Borealis">
+    <name>Item 37</name>
+    <price currency="USD">336.59</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-038" family="Atlas">
+    <name>Item 38</name>
+    <price currency="USD">380.32</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+  <p:product sku="SKU-039" family="Fjord">
+    <name>Item 39</name>
+    <price currency="USD">467.22</price>
+    <description><![CDATA[Contains <markup> & symbols]]></description>
+  </p:product>
+</catalog>

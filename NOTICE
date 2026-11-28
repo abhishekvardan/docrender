@@ -1,0 +1,20 @@
+docrender
+Copyright 2026 docrender contributors
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product loads the following third-party engines at runtime. Each keeps its own license:
+
+  pdfjs-dist (PDF.js) ........ Apache-2.0     Mozilla Foundation
+  docx-preview ............... Apache-2.0     Volodymyr Baydalka
+  @e965/xlsx (SheetJS CE) .... Apache-2.0     SheetJS LLC (community edition mirror)
+  fflate ..................... MIT            Arjun Barrett
+  markdown-it ................ MIT            Vitaly Puzrin, Alex Kocharin
+  dompurify .................. MPL-2.0 OR Apache-2.0   Cure53 and contributors
+  papaparse .................. MIT            Matthew Holt
+  yaml ....................... ISC            Eemeli Aro
+
+Development-only tools (not shipped): vite, vitest, playwright, typescript, pdf-lib (MIT),
+docx (MIT), pptxgenjs (MIT), pixelmatch (ISC), pngjs (MIT), happy-dom (MIT), tsx (MIT).
+
+No AGPL or GPL code is included or linked. ONLYOFFICE (AGPL-3.0) and LibreOffice (MPL-2.0) can be
+used only as separate, optional conversion services reached over HTTP (see docs/ADAPTERS.md).

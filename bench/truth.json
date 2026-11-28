@@ -1,0 +1,847 @@
+{
+  "fy2025-workbook.xlsx": [
+    {
+      "id": "xlsx.date-long",
+      "desc": "Summary!B2 long date format",
+      "tokens": [
+        "Saturday, February 14, 2026 9:30 AM"
+      ]
+    },
+    {
+      "id": "xlsx.summary-row-North",
+      "desc": "Summary row North: Q1, Total ($M), Growth %, Share %",
+      "tokens": [
+        "North",
+        "22,349,850",
+        "$66M",
+        "-3.6%",
+        "20.3%"
+      ]
+    },
+    {
+      "id": "xlsx.summary-row-South",
+      "desc": "Summary row South: Q1, Total ($M), Growth %, Share %",
+      "tokens": [
+        "South",
+        "14,377,459",
+        "$61M",
+        "15.6%",
+        "18.7%"
+      ]
+    },
+    {
+      "id": "xlsx.summary-row-East",
+      "desc": "Summary row East: Q1, Total ($M), Growth %, Share %",
+      "tokens": [
+        "East",
+        "21,994,050",
+        "$61M",
+        "12.2%",
+        "18.6%"
+      ]
+    },
+    {
+      "id": "xlsx.summary-row-West",
+      "desc": "Summary row West: Q1, Total ($M), Growth %, Share %",
+      "tokens": [
+        "West",
+        "13,960,453",
+        "$57M",
+        "2.3%",
+        "17.4%"
+      ]
+    },
+    {
+      "id": "xlsx.summary-row-Central",
+      "desc": "Summary row Central: Q1, Total ($M), Growth %, Share %",
+      "tokens": [
+        "Central",
+        "19,774,590",
+        "$82M",
+        "9.7%",
+        "25.0%"
+      ]
+    },
+    {
+      "id": "xlsx.orders-first-row",
+      "desc": "Orders row 2: ISO date, price, $ revenue, margin %",
+      "tokens": [
+        "SO-100000",
+        "2025-01-01",
+        "475.07",
+        "$66,034.73",
+        "26.23%"
+      ]
+    },
+    {
+      "id": "xlsx.trend-month",
+      "desc": "Trend row 2: 'mmm yy' month with its three series values",
+      "tokens": [
+        "Jan 25",
+        "356",
+        "141",
+        "315"
+      ]
+    },
+    {
+      "id": "xlsx.format-3",
+      "desc": "Formats!C3 displays '3.14' (code 0.00)",
+      "tokens": [
+        "3.14"
+      ]
+    },
+    {
+      "id": "xlsx.format-4",
+      "desc": "Formats!C4 displays '1,234,567' (code #,##0)",
+      "tokens": [
+        "1,234,567"
+      ]
+    },
+    {
+      "id": "xlsx.format-5",
+      "desc": "Formats!C5 displays '1.23E-04' (code 0.00E+00)",
+      "tokens": [
+        "1.23E-04"
+      ]
+    },
+    {
+      "id": "xlsx.format-6",
+      "desc": "Formats!C6 displays '3/4' (code # ?/?)",
+      "tokens": [
+        "3/4"
+      ]
+    },
+    {
+      "id": "xlsx.format-8",
+      "desc": "Formats!C8 displays '26%' (code 0%)",
+      "tokens": [
+        "26%"
+      ]
+    },
+    {
+      "id": "xlsx.format-9",
+      "desc": "Formats!C9 displays '($1,234.50)' (code $#,##0.00_);($#,##0.00))",
+      "tokens": [
+        "($1,234.50)"
+      ]
+    },
+    {
+      "id": "xlsx.format-10",
+      "desc": "Formats!C10 displays '-42' (code [Blue]#,##0;[Red]-#,##0;\"zero\")",
+      "tokens": [
+        "-42"
+      ]
+    },
+    {
+      "id": "xlsx.format-11",
+      "desc": "Formats!C11 displays 'zero' (code [Blue]#,##0;[Red]-#,##0;\"zero\")",
+      "tokens": [
+        "zero"
+      ]
+    },
+    {
+      "id": "xlsx.format-12",
+      "desc": "Formats!C12 displays '2025-07-04 13:05:09' (code yyyy-mm-dd hh:mm:ss)",
+      "tokens": [
+        "2025-07-04 13:05:09"
+      ]
+    },
+    {
+      "id": "xlsx.format-13",
+      "desc": "Formats!C13 displays '42:00' (code [h]:mm)",
+      "tokens": [
+        "42:00"
+      ]
+    },
+    {
+      "id": "xlsx.format-14",
+      "desc": "Formats!C14 displays 'Mar 1, 1900' (code mmm d, yyyy)",
+      "tokens": [
+        "Mar 1, 1900"
+      ]
+    },
+    {
+      "id": "xlsx.format-15",
+      "desc": "Formats!C15 displays '128 units' (code @\" units\")",
+      "tokens": [
+        "128 units"
+      ]
+    },
+    {
+      "id": "xlsx.format-16",
+      "desc": "Formats!C16 displays '123-45-6789' (code 000-00-0000)",
+      "tokens": [
+        "123-45-6789"
+      ]
+    },
+    {
+      "id": "xlsx.format-17",
+      "desc": "Formats!C17 displays '2.5M' (code [>=1000000]0.0,,\"M\";[>=1000]0.0,\"K\";0)",
+      "tokens": [
+        "2.5M"
+      ]
+    },
+    {
+      "id": "xlsx.chart-bar-title",
+      "desc": "Bar chart exists (title)",
+      "tokens": [
+        "Quarterly revenue by region"
+      ]
+    },
+    {
+      "id": "xlsx.chart-line-title",
+      "desc": "Line chart exists (title)",
+      "tokens": [
+        "Units per month"
+      ]
+    }
+  ],
+  "board-deck.pptx": [
+    {
+      "id": "pptx.title-1",
+      "desc": "Slide 1 title",
+      "tokens": [
+        "Northwind FY2025"
+      ]
+    },
+    {
+      "id": "pptx.notes-1",
+      "desc": "Slide 1 speaker notes",
+      "tokens": [
+        "Welcome everyone"
+      ]
+    },
+    {
+      "id": "pptx.title-2",
+      "desc": "Slide 2 title",
+      "tokens": [
+        "Agenda"
+      ]
+    },
+    {
+      "id": "pptx.title-3",
+      "desc": "Slide 3 title",
+      "tokens": [
+        "Revenue by quarter"
+      ]
+    },
+    {
+      "id": "pptx.chart-3-North",
+      "desc": "Slide 3 chart series North values",
+      "tokens": [
+        "North",
+        "26",
+        "29",
+        "28",
+        "11"
+      ],
+      "kind": "series",
+      "series": "North",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "values": [
+        26.0,
+        29.0,
+        28.0,
+        11.0
+      ]
+    },
+    {
+      "id": "pptx.chart-3-South",
+      "desc": "Slide 3 chart series South values",
+      "tokens": [
+        "South",
+        "11",
+        "14",
+        "24",
+        "25"
+      ],
+      "kind": "series",
+      "series": "South",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "values": [
+        11.0,
+        14.0,
+        24.0,
+        25.0
+      ]
+    },
+    {
+      "id": "pptx.chart-3-East",
+      "desc": "Slide 3 chart series East values",
+      "tokens": [
+        "East",
+        "15",
+        "28",
+        "13",
+        "10"
+      ],
+      "kind": "series",
+      "series": "East",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "values": [
+        15.0,
+        28.0,
+        13.0,
+        10.0
+      ]
+    },
+    {
+      "id": "pptx.chart-3-West",
+      "desc": "Slide 3 chart series West values",
+      "tokens": [
+        "West",
+        "26",
+        "19",
+        "20",
+        "11"
+      ],
+      "kind": "series",
+      "series": "West",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "values": [
+        26.0,
+        19.0,
+        20.0,
+        11.0
+      ]
+    },
+    {
+      "id": "pptx.chart-3-Mix",
+      "desc": "Slide 3 chart series Mix values",
+      "tokens": [
+        "Mix",
+        "38",
+        "27",
+        "21",
+        "14"
+      ],
+      "kind": "series",
+      "series": "Mix",
+      "categories": [
+        "Atlas",
+        "Borealis",
+        "Cirrus",
+        "Dynamo"
+      ],
+      "values": [
+        38.0,
+        27.0,
+        21.0,
+        14.0
+      ]
+    },
+    {
+      "id": "pptx.title-4",
+      "desc": "Slide 4 title",
+      "tokens": [
+        "Trends"
+      ]
+    },
+    {
+      "id": "pptx.chart-4-Cirrus",
+      "desc": "Slide 4 chart series Cirrus values",
+      "tokens": [
+        "Cirrus",
+        "109",
+        "150",
+        "174",
+        "186",
+        "238",
+        "270",
+        "313",
+        "351",
+        "387",
+        "397",
+        "451",
+        "467"
+      ],
+      "kind": "series",
+      "series": "Cirrus",
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "values": [
+        109.0,
+        150.0,
+        174.0,
+        186.0,
+        238.0,
+        270.0,
+        313.0,
+        351.0,
+        387.0,
+        397.0,
+        451.0,
+        467.0
+      ]
+    },
+    {
+      "id": "pptx.chart-4-Atlas",
+      "desc": "Slide 4 chart series Atlas values",
+      "tokens": [
+        "Atlas",
+        "414",
+        "403",
+        "404",
+        "381",
+        "379",
+        "377",
+        "360",
+        "331",
+        "317",
+        "293",
+        "305",
+        "298"
+      ],
+      "kind": "series",
+      "series": "Atlas",
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "values": [
+        414.0,
+        403.0,
+        404.0,
+        381.0,
+        379.0,
+        377.0,
+        360.0,
+        331.0,
+        317.0,
+        293.0,
+        305.0,
+        298.0
+      ]
+    },
+    {
+      "id": "pptx.title-5",
+      "desc": "Slide 5 title",
+      "tokens": [
+        "Regional scorecard"
+      ]
+    },
+    {
+      "id": "pptx.table-5-North",
+      "desc": "Slide 5 table row North",
+      "tokens": [
+        "North",
+        "$54.7M",
+        "-2.3%",
+        "29.8%",
+        "Ahead"
+      ]
+    },
+    {
+      "id": "pptx.table-5-South",
+      "desc": "Slide 5 table row South",
+      "tokens": [
+        "South",
+        "$74.6M",
+        "19.7%",
+        "22.9%",
+        "On plan"
+      ]
+    },
+    {
+      "id": "pptx.table-5-East",
+      "desc": "Slide 5 table row East",
+      "tokens": [
+        "East",
+        "$50.6M",
+        "12.6%",
+        "20.5%",
+        "Ahead"
+      ]
+    },
+    {
+      "id": "pptx.table-5-West",
+      "desc": "Slide 5 table row West",
+      "tokens": [
+        "West",
+        "$85.9M",
+        "11.1%",
+        "33.3%",
+        "Ahead"
+      ]
+    },
+    {
+      "id": "pptx.table-5-Central",
+      "desc": "Slide 5 table row Central",
+      "tokens": [
+        "Central",
+        "$45.3M",
+        "23.7%",
+        "22.8%",
+        "Behind"
+      ]
+    },
+    {
+      "id": "pptx.title-6",
+      "desc": "Slide 6 title",
+      "tokens": [
+        "Shapes, gradients, connectors and rotation"
+      ]
+    },
+    {
+      "id": "pptx.title-7",
+      "desc": "Slide 7 title",
+      "tokens": [
+        "Picture with caption layout"
+      ]
+    },
+    {
+      "id": "pptx.title-8",
+      "desc": "Slide 8 title",
+      "tokens": [
+        "Section: Outlook"
+      ]
+    },
+    {
+      "id": "pptx.title-9",
+      "desc": "Slide 9 title",
+      "tokens": [
+        "Two-content layout"
+      ]
+    },
+    {
+      "id": "pptx.text-Central distribution",
+      "desc": "Body text 'Central distribution'",
+      "tokens": [
+        "Central distribution"
+      ]
+    },
+    {
+      "id": "pptx.text-Freight volatility",
+      "desc": "Body text 'Freight volatility'",
+      "tokens": [
+        "Freight volatility"
+      ]
+    },
+    {
+      "id": "pptx.text-Freight renegotiation",
+      "desc": "Body text 'Freight renegotiation'",
+      "tokens": [
+        "Freight renegotiation"
+      ]
+    }
+  ],
+  "fy2025-report.pdf": [
+    {
+      "id": "pdf.title",
+      "desc": "Document title",
+      "tokens": [
+        "FY2025 Annual Report"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 1: Risk",
+      "desc": "Page 1 heading",
+      "tokens": [
+        "Chapter 1: Risk"
+      ]
+    },
+    {
+      "id": "pdf.table-p1-North",
+      "desc": "Page 1 table row North",
+      "tokens": [
+        "North",
+        "$84M",
+        "-4.4%"
+      ]
+    },
+    {
+      "id": "pdf.table-p1-South",
+      "desc": "Page 1 table row South",
+      "tokens": [
+        "South",
+        "$58M",
+        "5.8%"
+      ]
+    },
+    {
+      "id": "pdf.table-p1-East",
+      "desc": "Page 1 table row East",
+      "tokens": [
+        "East",
+        "$76M",
+        "13.3%"
+      ]
+    },
+    {
+      "id": "pdf.table-p1-West",
+      "desc": "Page 1 table row West",
+      "tokens": [
+        "West",
+        "$66M",
+        "8.5%"
+      ]
+    },
+    {
+      "id": "pdf.table-p1-Central",
+      "desc": "Page 1 table row Central",
+      "tokens": [
+        "Central",
+        "$64M",
+        "13.0%"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 2: Markets",
+      "desc": "Page 2 heading",
+      "tokens": [
+        "Chapter 2: Markets"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 3: Operations",
+      "desc": "Page 3 heading",
+      "tokens": [
+        "Chapter 3: Operations"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 4: Finance",
+      "desc": "Page 4 heading",
+      "tokens": [
+        "Chapter 4: Finance"
+      ]
+    },
+    {
+      "id": "pdf.table-p4-North",
+      "desc": "Page 4 table row North",
+      "tokens": [
+        "North",
+        "$54M",
+        "11.8%"
+      ]
+    },
+    {
+      "id": "pdf.table-p4-South",
+      "desc": "Page 4 table row South",
+      "tokens": [
+        "South",
+        "$72M",
+        "17.3%"
+      ]
+    },
+    {
+      "id": "pdf.table-p4-East",
+      "desc": "Page 4 table row East",
+      "tokens": [
+        "East",
+        "$57M",
+        "14.8%"
+      ]
+    },
+    {
+      "id": "pdf.table-p4-West",
+      "desc": "Page 4 table row West",
+      "tokens": [
+        "West",
+        "$55M",
+        "19.4%"
+      ]
+    },
+    {
+      "id": "pdf.table-p4-Central",
+      "desc": "Page 4 table row Central",
+      "tokens": [
+        "Central",
+        "$84M",
+        "-0.6%"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 5: Markets",
+      "desc": "Page 5 heading",
+      "tokens": [
+        "Chapter 5: Markets"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 6: People",
+      "desc": "Page 6 heading",
+      "tokens": [
+        "Chapter 6: People"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 7: Finance",
+      "desc": "Page 7 heading",
+      "tokens": [
+        "Chapter 7: Finance"
+      ]
+    },
+    {
+      "id": "pdf.table-p7-North",
+      "desc": "Page 7 table row North",
+      "tokens": [
+        "North",
+        "$82M",
+        "1.7%"
+      ]
+    },
+    {
+      "id": "pdf.table-p7-South",
+      "desc": "Page 7 table row South",
+      "tokens": [
+        "South",
+        "$47M",
+        "5.3%"
+      ]
+    },
+    {
+      "id": "pdf.table-p7-East",
+      "desc": "Page 7 table row East",
+      "tokens": [
+        "East",
+        "$81M",
+        "10.8%"
+      ]
+    },
+    {
+      "id": "pdf.table-p7-West",
+      "desc": "Page 7 table row West",
+      "tokens": [
+        "West",
+        "$88M",
+        "17.8%"
+      ]
+    },
+    {
+      "id": "pdf.table-p7-Central",
+      "desc": "Page 7 table row Central",
+      "tokens": [
+        "Central",
+        "$43M",
+        "-1.9%"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 8: Finance",
+      "desc": "Page 8 heading",
+      "tokens": [
+        "Chapter 8: Finance"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 9: Markets",
+      "desc": "Page 9 heading",
+      "tokens": [
+        "Chapter 9: Markets"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 10: People",
+      "desc": "Page 10 heading",
+      "tokens": [
+        "Chapter 10: People"
+      ]
+    },
+    {
+      "id": "pdf.table-p10-North",
+      "desc": "Page 10 table row North",
+      "tokens": [
+        "North",
+        "$43M",
+        "23.1%"
+      ]
+    },
+    {
+      "id": "pdf.table-p10-South",
+      "desc": "Page 10 table row South",
+      "tokens": [
+        "South",
+        "$49M",
+        "7.4%"
+      ]
+    },
+    {
+      "id": "pdf.table-p10-East",
+      "desc": "Page 10 table row East",
+      "tokens": [
+        "East",
+        "$59M",
+        "-3.7%"
+      ]
+    },
+    {
+      "id": "pdf.table-p10-West",
+      "desc": "Page 10 table row West",
+      "tokens": [
+        "West",
+        "$43M",
+        "1.1%"
+      ]
+    },
+    {
+      "id": "pdf.table-p10-Central",
+      "desc": "Page 10 table row Central",
+      "tokens": [
+        "Central",
+        "$72M",
+        "13.9%"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 11: Markets",
+      "desc": "Page 11 heading",
+      "tokens": [
+        "Chapter 11: Markets"
+      ]
+    },
+    {
+      "id": "pdf.heading-Chapter 12: Risk",
+      "desc": "Page 12 heading",
+      "tokens": [
+        "Chapter 12: Risk"
+      ]
+    }
+  ],
+  "_meta": {
+    "pdfPages": 12,
+    "generated": "2026-11-26"
+  }
+}

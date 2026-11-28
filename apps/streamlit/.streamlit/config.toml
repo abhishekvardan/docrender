@@ -1,0 +1,8 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 500
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false

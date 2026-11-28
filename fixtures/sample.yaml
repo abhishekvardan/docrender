@@ -1,0 +1,16 @@
+# docrender YAML fixture
+name: docrender
+formats:
+  - pdf
+  - docx
+settings:
+  workers: true
+  zoom: 1.25
+  anchors: &base
+    retries: 3
+  derived:
+    <<: *base
+    timeout: 30
+note: searchable needle phrase
+---
+second: document

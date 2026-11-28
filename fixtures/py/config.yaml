@@ -1,0 +1,29 @@
+# Service configuration
+service:
+  name: northwind-api
+  replicas: 3
+  ports: [8080, 8443]
+defaults: &defaults
+  timeout: 30s
+  retries: 3
+regions:
+  - name: North
+    <<: *defaults
+    weight: 7
+  - name: South
+    <<: *defaults
+    weight: 6
+  - name: East
+    <<: *defaults
+    weight: 3
+  - name: West
+    <<: *defaults
+    weight: 4
+  - name: Central
+    <<: *defaults
+    weight: 5
+---
+# second document
+feature_flags:
+  cirrus_launch: true
+  legacy_atlas: false

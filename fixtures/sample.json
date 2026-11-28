@@ -1,0 +1,123 @@
+{
+  "name": "docrender",
+  "version": "0.1.0",
+  "formats": [
+    "pdf",
+    "docx",
+    "xlsx",
+    "pptx"
+  ],
+  "nested": {
+    "deep": {
+      "deeper": {
+        "value": 42,
+        "flag": true,
+        "nothing": null
+      }
+    }
+  },
+  "list": [
+    {
+      "id": 0,
+      "label": "item 0"
+    },
+    {
+      "id": 1,
+      "label": "item 1"
+    },
+    {
+      "id": 2,
+      "label": "item 2"
+    },
+    {
+      "id": 3,
+      "label": "item 3"
+    },
+    {
+      "id": 4,
+      "label": "item 4"
+    },
+    {
+      "id": 5,
+      "label": "item 5"
+    },
+    {
+      "id": 6,
+      "label": "item 6"
+    },
+    {
+      "id": 7,
+      "label": "item 7"
+    },
+    {
+      "id": 8,
+      "label": "item 8"
+    },
+    {
+      "id": 9,
+      "label": "item 9"
+    },
+    {
+      "id": 10,
+      "label": "item 10"
+    },
+    {
+      "id": 11,
+      "label": "item 11"
+    },
+    {
+      "id": 12,
+      "label": "item 12"
+    },
+    {
+      "id": 13,
+      "label": "item 13"
+    },
+    {
+      "id": 14,
+      "label": "item 14"
+    },
+    {
+      "id": 15,
+      "label": "item 15"
+    },
+    {
+      "id": 16,
+      "label": "item 16"
+    },
+    {
+      "id": 17,
+      "label": "item 17",
+      "needle": "searchable needle phrase"
+    },
+    {
+      "id": 18,
+      "label": "item 18"
+    },
+    {
+      "id": 19,
+      "label": "item 19"
+    },
+    {
+      "id": 20,
+      "label": "item 20"
+    },
+    {
+      "id": 21,
+      "label": "item 21"
+    },
+    {
+      "id": 22,
+      "label": "item 22"
+    },
+    {
+      "id": 23,
+      "label": "item 23"
+    },
+    {
+      "id": 24,
+      "label": "item 24"
+    }
+  ],
+  "url": "https://example.org"
+}

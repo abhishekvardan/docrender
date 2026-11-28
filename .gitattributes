@@ -1,0 +1,8 @@
+# Source: LF everywhere.
+* text=auto eol=lf
+
+# Fixtures are test inputs: keep their bytes exactly (no line-ending conversion).
+fixtures/** -text
+*.pdf binary
+*.png binary
+*.jpg binary

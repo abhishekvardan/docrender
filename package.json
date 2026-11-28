@@ -1,0 +1,105 @@
+{
+  "name": "@abhishekvardanbotta/docrender",
+  "version": "0.2.0",
+  "description": "Universal document rendering for the browser (Office, ODF, PDF, RTF, EPUB, text and data formats behind one API), plus compact, lossless LLM-ready text from the same parsers.",
+  "license": "Apache-2.0",
+  "author": "Abhishek Vardan Botta",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhishekvardan/docrender.git"
+  },
+  "homepage": "https://github.com/abhishekvardan/docrender#readme",
+  "bugs": "https://github.com/abhishekvardan/docrender/issues",
+  "keywords": ["document-viewer", "pdf", "docx", "xlsx", "pptx", "epub", "odf", "rtf", "office", "viewer", "renderer", "react", "llm", "rag", "tokens", "document-to-text", "markdown"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "import": "./dist/react/index.js"
+    },
+    "./llm": {
+      "types": "./dist/llm/index.d.ts",
+      "import": "./dist/llm/index.js"
+    },
+    "./style.css": "./dist/docrender.css"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "dev": "vite --port 5288",
+    "build": "vite build --config vite.lib.config.ts && tsc -p tsconfig.build.json",
+    "build:demo": "vite build",
+    "bench:llm": "tsx bench/run.ts",
+    "sample": "vite --config examples/sample-app/vite.config.js",
+    "typecheck": "tsc --noEmit",
+    "fixtures": "tsx scripts/make-fixtures.ts",
+    "pretest": "tsx scripts/ensure-fixtures.ts",
+    "test": "vitest run",
+    "pretest:visual": "tsx scripts/ensure-fixtures.ts",
+    "test:visual": "playwright test",
+    "test:visual:update": "playwright test --update-snapshots",
+    "test:reference": "tsx scripts/reference-compare.ts",
+    "capture": "tsx scripts/capture.ts",
+    "build:streamlit": "vite build -c vite.streamlit.config.ts",
+    "demo:streamlit": "npm run build:streamlit && cd apps/streamlit && streamlit run app.py"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@e965/xlsx": "0.20.3",
+    "docx-preview": "0.4.1",
+    "dompurify": "3.4.17",
+    "fflate": "0.8.3",
+    "markdown-it": "15.0.3",
+    "papaparse": "5.7.0",
+    "pdfjs-dist": "6.5.438",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^24.0.0",
+    "@types/papaparse": "^5.3.16",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "docx": "9.15.3",
+    "happy-dom": "^21.0.4",
+    "pdf-lib": "1.17.1",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "pptxgenjs": "4.0.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.3.0",
+    "vitest": "^5.1.0"
+  }
+}

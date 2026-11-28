@@ -1,0 +1,130 @@
+[
+  {
+    "file": "annual-review.docx",
+    "group": "Office",
+    "title": "Annual review (Word)",
+    "producer": "python-docx",
+    "exercises": "Default Word template styles, headings, bullet + numbered lists, table style with shading and merged cells, PNG picture, header/footer with PAGE/NUMPAGES fields, hyperlink, landscape section",
+    "size": 42460
+  },
+  {
+    "file": "fy2025-workbook.xlsx",
+    "group": "Office",
+    "title": "FY2025 workbook (Excel, 5,000 rows)",
+    "producer": "openpyxl",
+    "exercises": "Merged title, accounting/percent/date/scaled formats, colour scale, data bars, cellIs rule, frozen panes, comments, hyperlink, rotated text, bar/pie/line charts WITHOUT cached values, image, hidden column and sheet, number-format torture sheet",
+    "size": 287863
+  },
+  {
+    "file": "board-deck.pptx",
+    "group": "Office",
+    "title": "Board deck (PowerPoint)",
+    "producer": "python-pptx",
+    "exercises": "Microsoft default template masters/layouts, title/bullets/section/two-content/picture layouts, column/doughnut/line/scatter charts, table with fills, 16 preset shapes, gradients, connectors, rotation, rich text, speaker notes, picture placeholder crop",
+    "size": 82604
+  },
+  {
+    "file": "fy2025-report.pdf",
+    "group": "Documents",
+    "title": "Annual report (PDF, 13+ pages)",
+    "producer": "reportlab",
+    "exercises": "Multi-page flowables, bookmarks/outline, tables, embedded image, links, running footer",
+    "size": 88268
+  },
+  {
+    "file": "handbook.odt",
+    "group": "OpenDocument",
+    "title": "Operations handbook (ODT)",
+    "producer": "odfpy",
+    "exercises": "Named + automatic styles, spans, list, table with cell styles, non-Latin text",
+    "size": 2625
+  },
+  {
+    "file": "inventory.ods",
+    "group": "OpenDocument",
+    "title": "Inventory (ODS)",
+    "producer": "odfpy",
+    "exercises": "Typed float/string cells, 200 rows",
+    "size": 5518
+  },
+  {
+    "file": "field-report.rtf",
+    "group": "Documents",
+    "title": "Field report (RTF)",
+    "producer": "hand-written",
+    "exercises": "Font/colour tables, \\u Unicode, character styles, bullets, bordered shaded table, HYPERLINK field, page break",
+    "size": 2446
+  },
+  {
+    "file": "coastal-stories.epub",
+    "group": "Documents",
+    "title": "Coastal Stories (EPUB 3)",
+    "producer": "hand-written zip",
+    "exercises": "OPF spine, nav TOC, publisher CSS with drop caps, JPEG, cross-chapter links",
+    "size": 21022
+  },
+  {
+    "file": "orders.csv",
+    "group": "Text & data",
+    "title": "Orders (CSV)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 304944
+  },
+  {
+    "file": "orders.json",
+    "group": "Text & data",
+    "title": "Orders (JSON)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 1064956
+  },
+  {
+    "file": "config.yaml",
+    "group": "Text & data",
+    "title": "Service config (YAML, multi-doc, anchors)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 469
+  },
+  {
+    "file": "catalog.xml",
+    "group": "Text & data",
+    "title": "Product catalogue (XML, namespaces, CDATA)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 7953
+  },
+  {
+    "file": "README.md",
+    "group": "Text & data",
+    "title": "Release notes (Markdown, GFM, front matter, unsafe HTML)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 562
+  },
+  {
+    "file": "server.log",
+    "group": "Text & data",
+    "title": "Server log",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 3218520
+  },
+  {
+    "file": "page.html",
+    "group": "Text & data",
+    "title": "Status page (HTML with a script that must NOT run)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 657
+  },
+  {
+    "file": "notes.txt",
+    "group": "Text & data",
+    "title": "Meeting notes (UTF-8 text)",
+    "producer": "python stdlib",
+    "exercises": "",
+    "size": 2896
+  }
+]

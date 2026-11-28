@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- docrender XML fixture -->
+<catalog xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <book id="b1" lang="en">
+    <dc:title>Rendering &amp; Fidelity</dc:title>
+    <price currency="USD">29.99</price>
+    <description><![CDATA[Contains <markup> in CDATA]]></description>
+  </book>
+  <book id="b2">
+    <dc:title>The searchable needle phrase</dc:title>
+    <empty/>
+  </book>
+</catalog>

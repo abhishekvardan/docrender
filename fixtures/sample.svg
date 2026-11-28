@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160"><rect width="240" height="160" rx="16" fill="#1f4e79"/><circle cx="80" cy="80" r="44" fill="#f5a524"/><text x="140" y="88" fill="#fff" font-family="sans-serif" font-size="22">SVG</text><script>alert(1)</script></svg>

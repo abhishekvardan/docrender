@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>docrender sample</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b5bd6'/%3E%3Crect x='9' y='8' width='14' height='16' rx='2' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="side">
+      <header class="brand">
+        <span class="logo" aria-hidden="true">◧</span>
+        <div>
+          <strong>docrender</strong>
+          <small>Drop in any document</small>
+        </div>
+      </header>
+
+      <label class="add">
+        <input id="picker" type="file" multiple hidden />
+        <span class="add-plus" aria-hidden="true">+</span>
+        <span>
+          <b>Add documents</b>
+          <small>PDF, Word, Excel, PowerPoint, ODF, EPUB, RTF, CSV…</small>
+        </span>
+      </label>
+
+      <div class="list-head">
+        <span>Documents <em id="count">0</em></span>
+        <button id="samples" type="button" class="link">Load samples</button>
+      </div>
+      <ul class="list" id="list"></ul>
+      <p class="empty" id="empty">No documents yet. Add some files or load the samples.</p>
+
+      <footer class="meta" id="meta"></footer>
+      <div class="llm" id="llm" hidden>
+        <span id="llm-info">LLM text</span>
+        <button id="llm-copy" type="button">Copy for LLM</button>
+      </div>
+    </aside>
+
+    <main class="stage">
+      <div class="viewer" id="viewer"></div>
+      <div class="welcome" id="welcome">
+        <div class="welcome-card">
+          <div class="welcome-icons" aria-hidden="true">
+            <span style="--c:#e5484d">PDF</span><span style="--c:#3e63dd">DOCX</span><span style="--c:#30a46c">XLSX</span><span style="--c:#f76b15">PPTX</span>
+          </div>
+          <h1>Render any document, right in the browser</h1>
+          <p>Drag files anywhere on this page, or use <b>Add documents</b>.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div class="drop" id="drop"><div>Drop to render</div></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

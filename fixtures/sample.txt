@@ -1,0 +1,8 @@
+docrender plain-text fixture
+============================
+
+UTF-8 text: café, naïve, 日本語, emoji 🎉, Ελληνικά, עברית.
+	Tab-indented line.
+Trailing spaces preserved →   
+
+The searchable needle phrase is on line 9.
